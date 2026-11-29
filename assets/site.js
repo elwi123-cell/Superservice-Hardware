@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('details.menu').forEach(d=>{document.addEventListener('click',e=>{if(!d.contains(e.target))d.open=false})});const current=document.body.dataset.page;document.querySelectorAll('.nav a,.dropdown a').forEach(a=>{if(a.dataset.page===current)a.classList.add('active')});});
